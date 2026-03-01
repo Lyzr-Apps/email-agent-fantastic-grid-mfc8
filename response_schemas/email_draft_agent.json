@@ -1,0 +1,14 @@
+{
+  "agent_name": "Email Draft Agent",
+  "agent_id": "69a43211b36e375da0325e8b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "email_to": "string",
+    "email_subject": "string",
+    "email_body": "string",
+    "status": "string",
+    "message": "string"
+  }
+}

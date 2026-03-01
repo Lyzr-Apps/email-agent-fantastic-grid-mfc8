@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Draft Agent",
+  "agent_id": "69a43211b36e375da0325e8b",
+  "description": "Composes professional business emails (meetings, updates, proposals) based on user-provided recipient details and context, then saves the draft to Gmail using the configured integration. Writes in a clear, professional tone appropriate for business communication.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_to": "string",
+    "email_subject": "string",
+    "email_body": "string",
+    "status": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "email_to": "Recipient email address",
+    "email_subject": "Email subject line",
+    "email_body": "Full composed email body",
+    "status": "Status of the draft creation - success or error",
+    "message": "Confirmation message or error details"
+  }
+}

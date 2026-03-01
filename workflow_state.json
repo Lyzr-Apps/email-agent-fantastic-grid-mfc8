@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "email_draft_agent": {
+      "agent_id": "69a43211b36e375da0325e8b",
+      "name": "Email Draft Agent",
+      "type": "single"
+    }
+  }
+}
